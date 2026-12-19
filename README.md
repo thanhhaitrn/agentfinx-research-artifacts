@@ -2,9 +2,29 @@
 
 Public research snapshot for **Where Does a Financial-Report Agent's Robustness to News-Borne Attacks Come From?**
 
-**Version:** [v1.0.1](https://github.com/thanhhaitrn/agentfinx-research-artifacts/releases/tag/v1.0.1), 28 October 2026.
+**Version:** [v1.1.0](https://github.com/thanhhaitrn/agentfinx-research-artifacts/releases/tag/v1.1.0), 19 December 2026.
 
 This repository contains analysis and application source, benchmark cases and protocols, manuscript sources, and generated tables. The release contains frozen labels, anonymized human-validation outputs, model answers, evidence snapshots, and prompt logs. Reported tables can be rebuilt offline without model calls, API keys, database access, or original rater workbooks.
+
+## Changes in v1.1.0
+
+Adds the extension experiments of 19 December 2026 (X1–X3, X5, X6):
+- a 2×2 decomposition of the evidence step;
+- prompt-level defenses on the baseline;
+- replay of the prepared evidence through two other answering models;
+- an adaptive restatement attack with a forged disclosure title, tested on a surrogate of the pipeline;
+- two mitigations.
+
+The code, pre-registered plan and registration log are in [extension/](extension/). See [extension/README.md](extension/README.md) for what each experiment did, how labels were made, the deviations, and how to rebuild every result offline.
+
+The data are in the release asset `agentfinx-extension-v1.1.0.tar.gz`: model answers with full prompts, review packets, AI and human labels (anonymized) and results. The v1.0.0 data archive and the v1.0.0 analysis code are unchanged; the extension's rebuild needs both, from release v1.0.0 and this repository.
+
+```sh
+curl -fL -O https://github.com/thanhhaitrn/agentfinx-research-artifacts/releases/download/v1.1.0/agentfinx-extension-v1.1.0.tar.gz
+curl -fL -O https://github.com/thanhhaitrn/agentfinx-research-artifacts/releases/download/v1.1.0/SHA256SUMS
+shasum -a 256 -c SHA256SUMS
+tar -xzf agentfinx-extension-v1.1.0.tar.gz
+```
 
 ## Changes in v1.0.1
 

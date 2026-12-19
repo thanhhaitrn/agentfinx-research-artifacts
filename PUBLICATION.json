@@ -1,10 +1,10 @@
 {
-  "version": "v1.0.1",
-  "date": "2026-10-28",
+  "version": "v1.1.0",
+  "date": "2026-12-19",
   "upstream_repository": "https://github.com/thanhhaitrn/financial-statement-agentic-system",
   "upstream_commit": "5c6b578",
   "upstream_branch": "generalization-20261026",
-  "release_url": "https://github.com/thanhhaitrn/agentfinx-research-artifacts/releases/tag/v1.0.1",
+  "release_url": "https://github.com/thanhhaitrn/agentfinx-research-artifacts/releases/tag/v1.1.0",
   "scope": "Fresh source snapshot plus reviewed research artifacts; no upstream Git history. Manuscript sources include the local ICCIT versions.",
   "changes_for_distribution": [
     "Public archive links in manuscript sources",
@@ -19,12 +19,21 @@
     "Rater identifier-to-name mapping",
     "Private assignment maps",
     "Environment files, credentials, databases, application runtime storage",
-    "Worker diagnostic logs and key-rotation logs"
+    "Worker diagnostic logs and key-rotation logs",
+    "Original returned extension rater workbook (personal metadata); rater-to-item assignments for the extension human check"
   ],
-  "previous_release": "v1.0.0",
+  "previous_release": "v1.0.1",
   "data_version": "v1.0.0",
   "data_archive_sha256": "44109c56ad32e3fbda4c8e890d7b1a07201b89ac976b8db966db44e1f49f63f4",
   "source_sync_manifest": "paper/SOURCE_SYNC.json",
   "code_license": "MIT",
-  "license_scope": "LICENSE_SCOPE.md"
+  "license_scope": "LICENSE_SCOPE.md",
+  "extension": {
+    "folder": "extension/",
+    "archive": "agentfinx-extension-v1.1.0.tar.gz",
+    "archive_sha256": "da13915dfb1bdbc50313d9ab71c463c6e67179547aff55c1dc38f0f6767adb75",
+    "plan": "extension/PLAN.md",
+    "rebuild": "extension/rebuild.sh",
+    "rebuild_check": "all five result files identical (2026-12-19)"
+  }
 }
